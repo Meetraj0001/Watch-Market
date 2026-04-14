@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#0a0a0a"/>
+  <circle cx="400" cy="480" r="180" fill="none" stroke="#d4af37" stroke-width="2" opacity="0.35"/>
+  <text x="400" y="500" text-anchor="middle" fill="#d4af37" font-family="Georgia,serif" font-size="28" opacity="0.6">MK</text>
+  <text x="400" y="540" text-anchor="middle" fill="#666" font-family="system-ui,sans-serif" font-size="14">Image</text>
+</svg>
